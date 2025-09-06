@@ -1,0 +1,10 @@
+[package]
+name = "kolya-letter"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1"
+derive_more = { version = "2", features = ["full"] }
+fastnum = "0.7"
+maud = "0.27"
